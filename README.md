@@ -78,7 +78,7 @@ I'm an ML engineer who likes the unglamorous half of machine learning: getting a
 
 <br>
 
-## 🏅 Credential
+## 🏅 Credentials
 
 - 🎓 M.Sc. Data Science & Artificial Intelligence, DataScienceTech Institute, Sophia Antipolis (2024 – 2026)
 - 🎓 B.Tech Electronics & Communication Engineering, Gudlavalleru Engineering College (2015 – 2019)
